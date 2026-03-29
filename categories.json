@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "name": "办公",
+    "icon": "📄",
+    "color": "#FF4CAF50",
+    "appCount": 120
+  },
+  {
+    "id": "2",
+    "name": "娱乐",
+    "icon": "🎬",
+    "color": "#FF8BC34A",
+    "appCount": 85
+  },
+  {
+    "id": "3",
+    "name": "社交",
+    "icon": "💬",
+    "color": "#FFCDDC39",
+    "appCount": 64
+  },
+  {
+    "id": "4",
+    "name": "工具",
+    "icon": "🔧",
+    "color": "#FF009688",
+    "appCount": 156
+  },
+  {
+    "id": "5",
+    "name": "教育",
+    "icon": "📚",
+    "color": "#FF2E7D32",
+    "appCount": 42
+  },
+  {
+    "id": "6",
+    "name": "游戏",
+    "icon": "🎮",
+    "color": "#FF66BB6A",
+    "appCount": 230
+  },
+  {
+    "id": "7",
+    "name": "音乐",
+    "icon": "🎵",
+    "color": "#FF43A047",
+    "appCount": 38
+  },
+  {
+    "id": "8",
+    "name": "摄影",
+    "icon": "📷",
+    "color": "#FF81C784",
+    "appCount": 56
+  }
+]

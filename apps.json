@@ -1,0 +1,319 @@
+[
+  {
+    "id": "1",
+    "name": "Microsoft Office 365",
+    "description": "Microsoft Office 365 是最强大的办公套件，包含 Word、Excel、PowerPoint、Outlook 等应用程序。无论您身在何处，都可以随时随地高效工作。支持云存储，多人协作，让您的办公更加便捷。",
+    "developer": "Microsoft Corporation",
+    "category": "办公",
+    "iconUrl": "/Assets/Logo.png",
+    "accentColor": "#FF4CAF50",
+    "rating": 4.8,
+    "downloadCount": "1.2亿",
+    "size": "2.5 GB",
+    "version": "16.0.14332.20238",
+    "updateDate": "2024-03-15",
+    "website": "https://www.microsoft.com/office",
+    "supportEmail": "support@microsoft.com",
+    "systemRequirements": "Windows 8.1 或更高版本",
+    "language": "中文, 英文, 日文等 50+ 语言",
+    "ageRating": "3+",
+    "isGame": false,
+    "screenshots": [
+      "/Assets/Logo.png",
+      "/Assets/Logo.png",
+      "/Assets/Logo.png"
+    ],
+    "features": [
+      "包含 Word、Excel、PowerPoint、Outlook",
+      "1TB OneDrive 云存储空间",
+      "支持多人实时协作编辑",
+      "跨设备同步，随时随地访问",
+      "定期更新，获取最新功能"
+    ],
+    "reviews": [
+      {
+        "userName": "张三",
+        "userInitial": "张",
+        "userColor": "#FF4CAF50",
+        "rating": 5.0,
+        "content": "非常好用的办公软件，功能强大！",
+        "date": "2024-03-20"
+      },
+      {
+        "userName": "李四",
+        "userInitial": "李",
+        "userColor": "#FF8BC34A",
+        "rating": 4.5,
+        "content": "界面美观，操作流畅，推荐！",
+        "date": "2024-03-18"
+      },
+      {
+        "userName": "王五",
+        "userInitial": "王",
+        "userColor": "#FF43A047",
+        "rating": 5.0,
+        "content": "办公必备，云同步功能很实用。",
+        "date": "2024-03-15"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "微信",
+    "description": "微信是一款全方位的手机通讯应用，帮助你轻松连接全球好友。支持文字、语音、视频聊天，还有朋友圈、公众号、小程序等丰富功能。",
+    "developer": "腾讯科技",
+    "category": "社交",
+    "iconUrl": "/Assets/Logo.png",
+    "accentColor": "#FF66BB6A",
+    "rating": 4.7,
+    "downloadCount": "10亿+",
+    "size": "180 MB",
+    "version": "3.9.8",
+    "updateDate": "2024-03-18",
+    "website": "https://weixin.qq.com",
+    "supportEmail": "weixin@tencent.com",
+    "systemRequirements": "Windows 8.1 或更高版本",
+    "language": "简体中文",
+    "ageRating": "12+",
+    "isGame": false,
+    "screenshots": [
+      "/Assets/Logo.png",
+      "/Assets/Logo.png"
+    ],
+    "features": [
+      "文字、语音、视频聊天",
+      "朋友圈分享生活",
+      "公众号订阅",
+      "小程序即用即走",
+      "文件传输助手"
+    ],
+    "reviews": [
+      {
+        "userName": "小明",
+        "userInitial": "明",
+        "userColor": "#FF66BB6A",
+        "rating": 5.0,
+        "content": "日常必备，沟通很方便！",
+        "date": "2024-03-19"
+      },
+      {
+        "userName": "小红",
+        "userInitial": "红",
+        "userColor": "#FF2E7D32",
+        "rating": 4.8,
+        "content": "功能丰富，界面简洁。",
+        "date": "2024-03-17"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "网易云音乐",
+    "description": "网易云音乐是一款专注于发现与分享的音乐产品，依托专业音乐人、DJ、好友推荐及社交功能，为用户打造全新的音乐生活。",
+    "developer": "网易公司",
+    "category": "音乐",
+    "iconUrl": "/Assets/Logo.png",
+    "accentColor": "#FF2E7D32",
+    "rating": 4.9,
+    "downloadCount": "3亿+",
+    "size": "120 MB",
+    "version": "2.10.12",
+    "updateDate": "2024-03-10",
+    "website": "https://music.163.com",
+    "supportEmail": "music@163.com",
+    "systemRequirements": "Windows 8.1 或更高版本",
+    "language": "简体中文",
+    "ageRating": "4+",
+    "isGame": false,
+    "screenshots": [
+      "/Assets/Logo.png",
+      "/Assets/Logo.png"
+    ],
+    "features": [
+      "海量音乐曲库",
+      "个性化推荐",
+      "高品质音质",
+      "歌单分享",
+      "云同步收藏"
+    ],
+    "reviews": [
+      {
+        "userName": "音乐迷",
+        "userInitial": "音",
+        "userColor": "#FF009688",
+        "rating": 5.0,
+        "content": "音质很好，推荐算法也很准！",
+        "date": "2024-03-21"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Photoshop Express",
+    "description": "Adobe Photoshop Express 是一款功能强大的照片编辑应用，提供专业的编辑工具和滤镜效果，让您的照片更加出色。",
+    "developer": "Adobe Inc.",
+    "category": "摄影",
+    "iconUrl": "/Assets/Logo.png",
+    "accentColor": "#FF009688",
+    "rating": 4.6,
+    "downloadCount": "5000万+",
+    "size": "85 MB",
+    "version": "8.4.2",
+    "updateDate": "2024-03-12",
+    "website": "https://www.adobe.com",
+    "supportEmail": "support@adobe.com",
+    "systemRequirements": "Windows 8.1 或更高版本",
+    "language": "多语言支持",
+    "ageRating": "4+",
+    "isGame": false,
+    "screenshots": [
+      "/Assets/Logo.png",
+      "/Assets/Logo.png"
+    ],
+    "features": [
+      "专业滤镜效果",
+      "智能修复工具",
+      "文字和贴纸",
+      "拼贴画制作",
+      "一键分享"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "5",
+    "name": "Minecraft",
+    "description": "Minecraft 是一款沙盒建造游戏，玩家可以在一个三维世界里用各种方块建造建筑物。探索无限世界，建造从最简单的家到最宏伟的城堡的一切。",
+    "developer": "Mojang Studios",
+    "category": "游戏",
+    "iconUrl": "/Assets/Logo.png",
+    "accentColor": "#FF43A047",
+    "rating": 4.9,
+    "downloadCount": "2亿+",
+    "size": "1.2 GB",
+    "version": "1.20.4",
+    "updateDate": "2024-03-08",
+    "website": "https://www.minecraft.net",
+    "supportEmail": "support@mojang.com",
+    "systemRequirements": "Windows 8.1 或更高版本, 4GB RAM",
+    "language": "多语言支持",
+    "ageRating": "7+",
+    "isGame": true,
+    "screenshots": [
+      "/Assets/Logo.png",
+      "/Assets/Logo.png"
+    ],
+    "features": [
+      "无限世界探索",
+      "创意模式建造",
+      "生存模式挑战",
+      "多人联机游戏",
+      "红石电路系统"
+    ],
+    "reviews": [
+      {
+        "userName": "Steve",
+        "userInitial": "S",
+        "userColor": "#FF43A047",
+        "rating": 5.0,
+        "content": "Best game ever! Creative and fun.",
+        "date": "2024-03-22"
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Asphalt 9",
+    "description": "Asphalt 9: Legends 是一款极速赛车游戏，拥有顶级豪车阵容，在世界各地的赛道上驰骋，体验极致竞速快感。",
+    "developer": "Gameloft",
+    "category": "游戏",
+    "iconUrl": "/Assets/Logo.png",
+    "accentColor": "#FF8BC34A",
+    "rating": 4.7,
+    "downloadCount": "8000万+",
+    "size": "2.8 GB",
+    "version": "4.2.0",
+    "updateDate": "2024-03-14",
+    "website": "https://www.gameloft.com",
+    "supportEmail": "support@gameloft.com",
+    "systemRequirements": "Windows 8.1 或更高版本, 4GB RAM",
+    "language": "多语言支持",
+    "ageRating": "12+",
+    "isGame": true,
+    "screenshots": [
+      "/Assets/Logo.png",
+      "/Assets/Logo.png"
+    ],
+    "features": [
+      "顶级豪车阵容",
+      "真实赛道场景",
+      "多人在线竞速",
+      "自定义改装",
+      "生涯模式挑战"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "7",
+    "name": "Candy Crush Saga",
+    "description": "Candy Crush Saga 是一款经典的三消游戏，匹配彩色糖果，完成各种挑战关卡，享受甜蜜的消除乐趣。",
+    "developer": "King",
+    "category": "游戏",
+    "iconUrl": "/Assets/Logo.png",
+    "accentColor": "#FF81C784",
+    "rating": 4.5,
+    "downloadCount": "5亿+",
+    "size": "95 MB",
+    "version": "1.250.0",
+    "updateDate": "2024-03-16",
+    "website": "https://www.king.com",
+    "supportEmail": "support@king.com",
+    "systemRequirements": "Windows 8.1 或更高版本",
+    "language": "多语言支持",
+    "ageRating": "3+",
+    "isGame": true,
+    "screenshots": [
+      "/Assets/Logo.png",
+      "/Assets/Logo.png"
+    ],
+    "features": [
+      "数千个精彩关卡",
+      "多种游戏模式",
+      "每日奖励",
+      "与好友竞争",
+      "离线游戏支持"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "8",
+    "name": "PUBG Mobile",
+    "description": "PUBG Mobile 是一款战术竞技型射击游戏，100名玩家空降岛屿，搜集装备，生存到最后。",
+    "developer": "Tencent Games",
+    "category": "游戏",
+    "iconUrl": "/Assets/Logo.png",
+    "accentColor": "#FF388E3C",
+    "rating": 4.6,
+    "downloadCount": "10亿+",
+    "size": "1.8 GB",
+    "version": "3.1.0",
+    "updateDate": "2024-03-20",
+    "website": "https://www.pubgmobile.com",
+    "supportEmail": "support@pubgmobile.com",
+    "systemRequirements": "Windows 8.1 或更高版本, 4GB RAM",
+    "language": "多语言支持",
+    "ageRating": "16+",
+    "isGame": true,
+    "screenshots": [
+      "/Assets/Logo.png",
+      "/Assets/Logo.png"
+    ],
+    "features": [
+      "100人同场竞技",
+      "多种地图选择",
+      "团队模式",
+      "丰富武器装备",
+      "语音交流系统"
+    ],
+    "reviews": []
+  }
+]
